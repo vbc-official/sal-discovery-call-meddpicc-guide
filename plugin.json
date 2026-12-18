@@ -1,0 +1,17 @@
+{
+  "name": "sal-discovery-call-meddpicc-guide",
+  "displayName": "Running Structured B2B Discovery Calls with MEDDPICC (Điều phối cuộc gọi khám phá nhu cầu B2B bài bản theo khung MEDDPICC)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-discovery-call-meddpicc-guide",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Running Structured B2B Discovery Calls with MEDDPICC | Điều phối cuộc gọi khám phá nhu cầu B2B bài bản theo khung MEDDPICC - Hướng dẫn nhân sự kinh doanh thực hiện cuộc gọi khám phá",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-discovery-call-meddpicc-guide (Điều phối cuộc gọi khám phá nhu cầu B2B bài bản theo khung MEDDPICC) to my current task",
+    "Validate inputs and checklist for sal-discovery-call-meddpicc-guide"
+  ]
+}
